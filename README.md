@@ -3,7 +3,7 @@
 英文名：lnmp-wordpress-ops
 
 ## 项目核心目标
-用 Python 脚本实现 LNMP 环境的自动化部署、WordPress 站点的快速搭建、服务监控与数据备份，替代手动操作，体现运维自动化思维。
+用 Python 脚本实现 LNMP 环境的自动化部署、WordPress 站点的快速搭建、服务监控与数据备份，替代手动操作，体现运维自动化思维。当然项目目前正在完善中！！！
 
 ## 技术栈
 - 底层环境：Linux（Ubuntu/Debian 或 CentOS）
